@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Poppins, Arial, sans-serif;
+        background: linear-gradient(120deg, #ff9a9e, #a18cd1, #fbc2eb);
+        background-size: 300% 300%;
+        animation: gradientMove 12s ease infinite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow-y: auto;
+    }
+
+    @keyframes gradientMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .form-box {
+        backdrop-filter: blur(12px);
+        background: rgba(255, 255, 255, 0.25);
+        padding: 40px;
+        width: 90%;
+        max-width: 420px;
+        border-radius: 20px;
+        box-shadow: 0 0 25px rgba(255,255,255,0.3);
+        color: #fff;
+        animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 25px;
+        background: linear-gradient(90deg, #ffe259, #ffa751);
+        -webkit-background-clip: text;
+        color: transparent;
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    label {
+        font-size: 15px;
+        color: black;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="email"],
+    input[type="number"] {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        margin-bottom: 15px;
+        font-size: 15px;
+        outline: none;
+        background: rgba(255,255,255,0.7);
+        transition: 0.3s;
+    }
+
+    input:focus {
+        background: rgba(255,255,255,1);
+        box-shadow: 0 0 8px rgba(255,255,255,0.8);
+        transform: scale(1.02);
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        padding: 14px;
+        background: linear-gradient(90deg, #36d1dc, #5b86e5);
+        color: white;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 12px rgba(255,255,255,0.8);
+    }
+</style>
+</head>
+<body>
+
+<div class="form-box">
+    <form action="custreg" method="post">
+        <h1>Customer Registration</h1>
+        
+        <label>User Name</label>
+        <input type="text" name="cname">
+
+        <label>Password</label>
+        <input type="password" name="cpwd">
+
+        <label>First Name</label>
+        <input type="text" name="cfname">
+
+        <label>Last Name</label>
+        <input type="text" name="clname">
+
+        <label>Address</label>
+        <input type="text" name="caddr">
+
+        <label>Mail Id</label>
+        <input type="email" name="cmail">
+
+        <label>Phone Number</label>
+        <input type="number" name="cphn">
+
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+</body>
+</html>

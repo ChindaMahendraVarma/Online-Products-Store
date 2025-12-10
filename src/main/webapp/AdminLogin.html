@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<style>
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+
+       
+background: url("https://img.freepik.com/premium-vector/wall-with-mouse-laptop-with-shopping-cart-discount-tag-it-beige-background_1174726-9281.jpg?semt=ais_hybrid&w=740&q=80") 
+                    no-repeat center center/cover;
+
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+   
+        
+    }
+
+    .login-box {
+        background: rgba(255, 255, 255, 0.25);
+        padding: 40px;
+        width: 350px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        border: 1px solid rgba(255,255,255,0.4);
+        animation: fadeIn 1s ease;
+    }
+
+    h1 {
+        color: #fff;
+        margin-bottom: 25px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+    }
+
+    label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: black;
+        font-size: 18px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+        width: 90%;
+        padding: 12px;
+        border: none;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        font-size: 16px;
+        outline: none;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        padding: 12px;
+        background-color: #4e54c8;
+        color: #fff;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #363bb8;
+        transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+</style>
+
+<body>
+
+<div class="login-box">
+    <h1 style="color:black">Admin Login</h1>
+
+    <form action="alogin" method="post">
+        <label>User Name</label>
+        <input type="text" name="uname" required>
+
+        <label>Password</label>
+        <input type="password" name="upwd" required>
+
+        <input type="submit" value="Login">
+    </form>
+</div>
+</body>
+</html>

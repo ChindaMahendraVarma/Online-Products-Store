@@ -1,0 +1,57 @@
+
+
+body, h1, a {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 26px;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+a {
+    display: block;
+    width: 200px;
+    padding: 12px;
+    margin: 12px auto;
+    font-size: 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+a[href="AddProduct.html"] {
+    background: #4e73df;
+}
+a[href="AddProduct.html"]:hover {
+    background: #2e59d9;
+}
+
+a[href="View1"] {
+    background: #1cc88a;
+}
+a[href="View1"]:hover {
+    background: #17a673;
+}
+
+a[href="logout"] {
+    background: #e74a3b;
+}
+a[href="logout"]:hover {
+    background: #c0392b;
+}

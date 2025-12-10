@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Launch Products</title>
+<style>
+
+body, h1, form, input, label {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: url(https://media.istockphoto.com/id/1295290700/photo/global-currency-exchange-concept-hand-holding-world-with-virtual-line-effect-and-dollar-yuan.jpg?s=612x612&w=0&k=20&c=Ull4QR9y1CtcnFgWhHBy0-oUglpHzDxcfWTsjsPB_qM=) no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 50px; 
+}
+
+
+.container {
+    background: rgba(255, 255, 255, 0.2); 
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    width: 400px;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #fff; 
+}
+
+
+h1 u {
+    text-decoration: underline;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.7);
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input[type="text"]::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+input[type="text"]:focus {
+    border-color: #4e73df;
+    outline: none;
+    background: rgba(255,255,255,0.2);
+}
+
+
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: rgba(78, 115, 223, 0.8);
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover {
+    background: rgba(46, 89, 217, 0.9);
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1><u>Launch Products!!!</u></h1>
+    <form action="aps" method="post">
+        <label>Pcode</label>
+        <input type="text" name="pcode" placeholder="Enter product code">
+        
+        <label>PName</label>
+        <input type="text" name="pname" placeholder="Enter product name">
+        
+        <label>PCompany</label>
+        <input type="text" name="pcompany" placeholder="Enter company name">
+        
+        <label>PPrice</label>
+        <input type="text" name="pprice" placeholder="Enter price">
+        
+        <label>PQty</label>
+        <input type="text" name="pqty" placeholder="Enter quantity">
+        
+        <input type="submit" value="Add Product">
+    </form>
+</div>
+
+</body>
+</html>
